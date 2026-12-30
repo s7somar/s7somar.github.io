@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.s7somar.twa",
+        "sha256_cert_fingerprints": ["C2:15:1E:B8:E0:8A:42:6F:FA:F0:95:75:2A:44:26:9C:2C:6E:BC:6B:2C:48:D6:92:2D:25:50:F8:8D:7C:AA:F7"]
+      }
+    }]
